@@ -199,8 +199,3 @@ def prove_case_elimination(variable: Formula, conclusion: Formula) -> Derivation
     d.add_mp(not_conclusion_to_variable, intermediate2)
 
     return d.deduct(neg_imp).deduct(pos_imp)
-
-
-# ---------------------------------------------------------------------------
-# Доказательство формулы по таблице истинности и теореме о дедукции
-# ---------------------------------------------------------------------------
